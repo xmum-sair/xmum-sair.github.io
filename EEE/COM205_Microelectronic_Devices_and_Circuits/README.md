@@ -9,6 +9,7 @@
 | [2018-09](2018-09/) | | | [nsd-chen](https://github.com/nsd-chen) | [Assignments](2018-09/Assignments/) |
 | [2023-09](2023-09/) | | | [nsd-chen](https://github.com/nsd-chen) | [Handbooks](2023-09/Handbooks/) · [Tutorials](2023-09/Tutorials/) |
 | [2025-04](2025-04/) | | | [niconiconi-nico](https://github.com/niconiconi-nico) | Quiz1、Quiz2 纯题目版各 1 页；期末照片合并 OCR 版 2 页，内容为第 2、3 题；学期由贡献者暂定 / Quiz1 and Quiz2 questions, 1 page each; 2-page OCR final extract showing Q2 and Q3; session provisionally supplied by contributor |
+| [2026-09](2026-09/) |  |  | 匿名 / anonymous | [Past-Papers](2026-09/Past-Papers/) |
 
 - 小贴士 / Tips：
 
